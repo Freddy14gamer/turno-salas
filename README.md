@@ -35,3 +35,7 @@ El código 204 confirma la cancelación y la hora 15 vuelve a estar disponible. 
 - [Pruebas](src/test/java/dev/freddy/turno/ScheduleTest.java) verifican aislamiento entre salas, conflictos, fechas inválidas y cancelación.
 
 Prototipo local. Quien conoce el comprobante puede cancelar. Evita compartirlo. Para un despliegue multiusuario harían falta identidad, cuotas y recuperación del comprobante.
+
+## Integración continua
+
+El archivo [docs/tests.yml](docs/tests.yml) contiene un flujo opcional para GitHub Actions. Para activarlo, muévelo a `.github/workflows/tests.yml`.
